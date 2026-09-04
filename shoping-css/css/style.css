@@ -1,0 +1,121 @@
+* {
+    margin:0;
+    padding: 0;
+   box-sizing: border-box ;
+   font-family: Arial, Helvetica, sans-serif;
+}
+ .heading {
+     background-color: #f0f3f2;   
+     background-image: url(../image/img.png);
+     background-repeat: no-repeat;
+     background-size: contain;
+     background-position:right;
+     padding: 90px;
+     margin-left: 15px;
+}
+
+.text2 {
+    color: #f0f3f2;
+}
+
+.search-box input {
+
+    margin-top: 30px;
+    width: 200px;
+    background-image: url(../images/magnifying-glass.png);
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+
+.nav {
+    margin-top: 10px;
+    padding: 20px;
+    margin-left: 60px;
+}
+
+.nav0{
+    margin-left: 5px;
+}
+
+.nav1 {
+    margin-left: 1120px;
+}
+.nav2 {
+    width: 120px;
+}
+
+.div1{
+    margin-left: 1230px;
+    display: inline;
+}
+.div2{
+    margin-left: 1310px;
+    display: inline;
+}
+.Product-container {
+    background-color: rgb(253, 253, 253) ;
+}
+
+.item1 {
+    width: 16%;
+    height: 440px;;
+    display: inline-block;
+    border-radius: 10px;
+    margin: 50px 65px;
+    background-color: rgb(253, 253, 253);
+    border: 2px solid #b3b8b2;
+}
+.sale {
+    width: 30px;
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 20px;
+    color: aliceblue;
+    background-color: red;
+}
+
+.item1 span {
+    width: 30px;
+    margin-top: 30px;
+    margin-left: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    background-color: lightblue;
+}
+
+
+.item1 img {
+    width: 210px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.star1 img {
+    width: 14px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.item1 h3 {
+    margin-left: 15px;
+}
+
+.cost {
+    margin-top: 35px;
+    margin-left: 20px;
+   
+}
+.cost p {
+    width: 50px;
+    height: 20px;
+    border-radius: 6px;
+    color: aliceblue;
+    background-color: rgb(21, 175, 21);
+    margin-left: 150px;
+    
+   
+}
+
+
+
+
